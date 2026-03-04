@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RuqyaTz</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+    <style>
+      /* 1) одинаковые картинки */
+      .card-img-top{
+  height: 500px;
+  object-fit: cover;
+}
+
+      /* 2) hover эффект */
+      .card-hover {
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+      .card-hover:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 14px 30px rgba(0, 0, 0, 0.18);
+      }
+
+      /* 3) анимация появления */
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(18px); }
+        to   { opacity: 1; transform: translateY(0); }
+      }
+      .fade-up {
+        animation: fadeUp 0.6s ease both;
+      }
+      .delay-1 { animation-delay: 0.05s; }
+      .delay-2 { animation-delay: 0.15s; }
+      .delay-3 { animation-delay: 0.25s; }
+
+      /* WhatsApp кнопка */
+      .btn-wa {
+        background: #25d366;
+        border: none;
+      }
+      .btn-wa:hover {
+        background: #1ebe5d;
+      }
+      .btn{
+  transition: all .2s ease;
+}
+
+.btn:hover{
+  transform: scale(1.03);
+}
+.navbar{
+  background:#0f3d2e !important;
+}
+.btn-primary{
+  background:#1b7a5a;
+  border:none;
+}
+    </style>
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand" href="/">
+          <img src="Rz.png" alt="logo" width="30" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="/">Ruqya</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- cards -->
+    <div class="container my-1 pt-4" style="max-width: 1100px;">
+      <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+
+        <div class="col fade-up delay-1">
+          <div class="card card-hover h-100">
+            <img src="photo_2026-03-04_10-43-25.jpg" class="card-img-top" alt="Ruqyaçi İlkin">
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Ruqyaçi İlkin</h5>
+              <p class="card-text text-muted mb-3">Seansın qiyməti 30 manat</p>
+
+              <div class="d-grid gap-2">
+                <a href="https://www.tiktok.com/messages?lang=ru-RU" class="btn btn-primary">Ruqyaçi ilə əlaqə</a>
+                <a class="btn btn-wa text-white" target="_blank"
+                   href="https://wa.me/994706685059?text=Salam%20Ruqya%20seansina%20yazilmaq%20isteyirem.%20Mumkundur?"
+                   target="_blank">                   
+                  WhatsApp ilə yazıl
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col fade-up delay-2">
+          <div class="card card-hover h-100">
+            <img src="af2b5dc38f13143810317f7a97e0dc45~tplv-tiktokx-cropcenter_1080_1080.jpeg" class="card-img-top" alt="Ruqyaçi Ali">
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1">Ruqyaçi Ali</h5>
+              <p class="card-text text-muted mb-3">Seansın qiyməti 13 manat</p>
+
+              <div class="d-grid gap-2">
+                <a href="https://www.tiktok.com/messages?lang=ru-RU" class="btn btn-primary">Ruqyaçi ilə əlaqə</a>
+                <a class="btn btn-wa text-white" target="_blank"
+                   href="https://wa.me/994555880052?text=Salam%20Ruqya%20seansina%20yazilmaq%20isteyirem.%20Mumkundur?">
+                  WhatsApp ilə yazıl
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col fade-up delay-3">
+          <div class="card card-hover h-100">
+            <img src="logman (2).jpg" class="card-img-top" alt="Ruqyaçi loğman">
+            <div class="card-body text-center">
+              <h5 class="card-title mb-1 btn-wa:hover">Premium Ruqyaçi Loğman</h5>
+              <p class="card-text text-muted mb-3">Seansın qiyməti 500$
+                1 Seansa cini çıxardır
+              </p>
+
+              <div class="d-grid gap-2">
+                <a href="logan.mp4" class="btn btn-primary">Ruqyaçi Haqqında</a>
+                <a class="btn btn-wa text-white" target="_blank"
+                   href="https://wa.me/994707361996?text=Salam%20Ruqya%20seansina%20yazilmaq%20isteyirem.%20Mumkundur?">
+                  WhatsApp ilə yazıl
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bootstrap JS: лучше в конце -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
